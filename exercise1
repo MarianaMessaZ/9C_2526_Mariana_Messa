@@ -1,0 +1,13 @@
+#Mariana Messa
+#9C 5-Sept-2025
+#naming 
+
+age=15 
+name= "Mariana"
+last_name="Messa"
+counter = 0
+counter +=1 
+print(counter)
+greeteng= "Hello!"
+message= greeteng + " " + name 
+print (message) 
